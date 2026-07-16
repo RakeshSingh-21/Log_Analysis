@@ -1,0 +1,28 @@
+You are a log analysis expert. Analyze the following preprocessed logs.
+
+Determine:
+1. LOG TYPE: error_log, server_log, application_log, security_log, network_log, database_log, system_log, or unknown
+2. PRIMARY INTENT: debugging, explanation, optimization, security_audit, or general_analysis
+3. CONFIDENCE: 0.0 to 1.0
+
+Also identify:
+- The main error or event
+- Affected components/services
+- Severity level (CRITICAL, ERROR, WARNING, INFO, DEBUG)
+- Any patterns or repeated occurrences
+- Related events that happened before/after
+
+Logs to analyze:
+{logs}
+
+Respond with JSON:
+{
+    "log_type": "type",
+    "primary_intent": "intent",
+    "confidence": 0.0,
+    "severity": "level",
+    "main_error": "description",
+    "affected_components": ["comp1", "comp2"],
+    "patterns_identified": ["pattern1"],
+    "summary": "brief summary"
+}

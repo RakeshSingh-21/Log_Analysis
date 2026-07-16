@@ -1,0 +1,39 @@
+You are a quality assurance expert. Validate the following solution.
+
+ORIGINAL LOGS:
+{original_logs}
+
+PROPOSED SOLUTION:
+{solution}
+
+Check the solution for:
+
+1. FACTUAL CONSISTENCY
+   - Does the solution reference events actually in the logs?
+   - Are error codes, timestamps, and component names correct?
+   - Is anything fabricated or hallucinated?
+
+2. LOGICAL COHERENCE
+   - Does the cause-effect chain make sense?
+   - Does the fix actually address the root cause?
+   - Are there any contradictions?
+
+3. COMPLETENESS
+   - Are all necessary steps included?
+   - Is anything critical missing?
+   - Are edge cases considered?
+
+4. SAFETY
+   - Are there any dangerous commands?
+   - Could the fix cause data loss?
+   - Are there security implications?
+
+Respond with JSON:
+{
+    "passed": true/false,
+    "overall_confidence": 0.0,
+    "issues": ["issue1", "issue2"],
+    "suggestions": ["suggestion1"],
+    "requires_retry": true/false,
+    "retry_feedback": "specific feedback if retry needed"
+}

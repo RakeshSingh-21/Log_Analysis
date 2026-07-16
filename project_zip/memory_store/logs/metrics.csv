@@ -1,0 +1,7 @@
+﻿timestamp,level,service,message,response_time_ms
+2024-01-15 10:23:45,ERROR,auth-service,Database connection failed,5200
+2024-01-15 10:23:46,WARN,auth-service,Retry 1/3 failed,2100
+2024-01-15 10:23:47,ERROR,auth-service,Retry 2/3 failed,1800
+2024-01-15 10:23:48,FATAL,auth-service,All retries exhausted,1500
+2024-01-15 10:24:01,ERROR,payment-service,Timeout connecting to gateway,30000
+2024-01-15 10:24:30,ERROR,payment-service,Gateway returned 502,1200

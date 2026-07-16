@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<logs>
+  <entry>
+    <timestamp>2024-01-15T10:23:45</timestamp>
+    <level>ERROR</level>
+    <service>auth-service</service>
+    <message>Database connection failed</message>
+    <trace_id>abc123</trace_id>
+  </entry>
+  <entry>
+    <timestamp>2024-01-15T10:23:48</timestamp>
+    <level>FATAL</level>
+    <service>auth-service</service>
+    <message>All retries exhausted, service unavailable</message>
+    <trace_id>abc123</trace_id>
+  </entry>
+</logs>

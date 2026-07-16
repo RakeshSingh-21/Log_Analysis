@@ -1,0 +1,734 @@
+2026-05-19 09:42:12,104 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 09:42:12,110 | INFO | mcp_client | ========================================
+2026-05-19 09:42:12,110 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 09:42:12,112 | INFO | mcp_client | ========================================
+2026-05-19 09:42:12,113 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 09:42:12,115 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 09:42:12,117 | INFO | mcp_client | Path validation successful
+2026-05-19 09:42:12,126 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 09:42:12,127 | DEBUG | mcp_client | Command: python
+2026-05-19 09:42:12,127 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 09:42:12,128 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 09:42:12,128 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 09:42:12,211 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 09:42:12,211 | INFO | mcp_client | ClientSession created
+2026-05-19 09:42:12,212 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 09:42:14,806 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 09:42:14,807 | INFO | mcp_client | Fetching available tools...
+2026-05-19 09:42:14,813 | INFO | mcp_client | Total tools received: 3
+2026-05-19 09:42:14,813 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 09:42:14,816 | INFO | mcp_client | Tool found: get_health
+2026-05-19 09:42:14,816 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 09:42:14,817 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 09:42:15,953 | WARNING | client | Tool ping_elasticsearch not listed by server, cannot validate any structured content
+2026-05-19 09:42:15,954 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 09:42:15,956 | INFO | mcp_client | Test completed successfully
+2026-05-19 09:42:16,798 | INFO | mcp_client | ========================================
+2026-05-19 09:42:16,799 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 09:42:16,799 | INFO | mcp_client | ========================================
+2026-05-19 10:18:46,884 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 10:18:46,889 | INFO | mcp_client | ========================================
+2026-05-19 10:18:46,890 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 10:18:46,890 | INFO | mcp_client | ========================================
+2026-05-19 10:18:46,892 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 10:18:46,893 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 10:18:46,893 | INFO | mcp_client | Path validation successful
+2026-05-19 10:18:46,894 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 10:18:46,895 | DEBUG | mcp_client | Command: python
+2026-05-19 10:18:46,895 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 10:18:46,895 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 10:18:46,895 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 10:18:46,965 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 10:18:46,966 | INFO | mcp_client | ClientSession created
+2026-05-19 10:18:46,966 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 10:18:49,377 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 10:18:49,377 | INFO | mcp_client | Fetching available tools...
+2026-05-19 10:18:49,383 | INFO | mcp_client | Total tools received: 4
+2026-05-19 10:18:49,383 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 10:18:49,385 | INFO | mcp_client | Tool found: get_health
+2026-05-19 10:18:49,389 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 10:18:49,390 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 10:18:49,390 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 10:18:49,971 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 10:18:49,972 | INFO | mcp_client | Test completed successfully
+2026-05-19 10:18:50,923 | INFO | mcp_client | ========================================
+2026-05-19 10:18:50,924 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 10:18:50,924 | INFO | mcp_client | ========================================
+2026-05-19 10:20:45,191 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 10:20:45,194 | INFO | mcp_client | ========================================
+2026-05-19 10:20:45,198 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 10:20:45,198 | INFO | mcp_client | ========================================
+2026-05-19 10:20:45,201 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 10:20:45,206 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 10:20:45,207 | INFO | mcp_client | Path validation successful
+2026-05-19 10:20:45,207 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 10:20:45,208 | DEBUG | mcp_client | Command: python
+2026-05-19 10:20:45,208 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 10:20:45,208 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 10:20:45,208 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 10:20:45,279 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 10:20:45,280 | INFO | mcp_client | ClientSession created
+2026-05-19 10:20:45,280 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 10:20:47,679 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 10:20:47,680 | INFO | mcp_client | Fetching available tools...
+2026-05-19 10:20:47,684 | INFO | mcp_client | Total tools received: 4
+2026-05-19 10:20:47,685 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 10:20:47,685 | INFO | mcp_client | Tool found: get_health
+2026-05-19 10:20:47,685 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 10:20:47,687 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 10:20:47,687 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 10:20:48,318 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 10:20:48,319 | INFO | mcp_client | Test completed successfully
+2026-05-19 10:20:49,261 | INFO | mcp_client | ========================================
+2026-05-19 10:20:49,262 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 10:20:49,263 | INFO | mcp_client | ========================================
+2026-05-19 10:23:14,159 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 10:23:14,161 | INFO | mcp_client | ========================================
+2026-05-19 10:23:14,162 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 10:23:14,162 | INFO | mcp_client | ========================================
+2026-05-19 10:23:14,163 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 10:23:14,164 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 10:23:14,164 | INFO | mcp_client | Path validation successful
+2026-05-19 10:23:14,165 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 10:23:14,166 | DEBUG | mcp_client | Command: python
+2026-05-19 10:23:14,167 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 10:23:14,167 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 10:23:14,167 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 10:23:14,245 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 10:23:14,246 | INFO | mcp_client | ClientSession created
+2026-05-19 10:23:14,246 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 10:23:28,940 | ERROR | mcp_client | MCP CLIENT FAILED
+  + Exception Group Traceback (most recent call last):
+  |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 88, in main
+  |     async with stdio_client(params) as (read, write):
+  |   File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 222, in __aexit__
+  |     await self.gen.athrow(value)
+  |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\stdio\__init__.py", line 182, in stdio_client
+  |     async with (
+  |   File "D:\ADK\Final\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 799, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Exception Group Traceback (most recent call last):
+    |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\stdio\__init__.py", line 189, in stdio_client
+    |     yield read_stream, write_stream
+    |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 92, in main
+    |     async with ClientSession(read, write) as session:
+    |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\shared\session.py", line 238, in __aexit__
+    |     return await self._task_group.__aexit__(exc_type, exc_val, exc_tb)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "D:\ADK\Final\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 799, in __aexit__
+    |     raise BaseExceptionGroup(
+    | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+    +-+---------------- 1 ----------------
+      | Traceback (most recent call last):
+      |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 102, in main
+      |     await session.initialize()
+      |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\session.py", line 171, in initialize
+      |     result = await self.send_request(
+      |              ^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\shared\session.py", line 306, in send_request
+      |     raise McpError(response_or_error.error)
+      | mcp.shared.exceptions.McpError: Connection closed
+      +------------------------------------
+2026-05-19 10:23:29,027 | INFO | mcp_client | ========================================
+2026-05-19 10:23:29,028 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 10:23:29,028 | INFO | mcp_client | ========================================
+2026-05-19 10:28:24,616 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 10:28:24,619 | INFO | mcp_client | ========================================
+2026-05-19 10:28:24,620 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 10:28:24,620 | INFO | mcp_client | ========================================
+2026-05-19 10:28:24,621 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 10:28:24,645 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 10:28:24,646 | INFO | mcp_client | Path validation successful
+2026-05-19 10:28:24,647 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 10:28:24,647 | DEBUG | mcp_client | Command: python
+2026-05-19 10:28:24,648 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 10:28:24,648 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 10:28:24,648 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 10:28:24,719 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 10:28:24,720 | INFO | mcp_client | ClientSession created
+2026-05-19 10:28:24,721 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 10:28:29,917 | ERROR | mcp_client | MCP CLIENT FAILED
+  + Exception Group Traceback (most recent call last):
+  |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 88, in main
+  |     async with stdio_client(params) as (read, write):
+  |   File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 222, in __aexit__
+  |     await self.gen.athrow(value)
+  |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\stdio\__init__.py", line 182, in stdio_client
+  |     async with (
+  |   File "D:\ADK\Final\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 799, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Exception Group Traceback (most recent call last):
+    |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\stdio\__init__.py", line 189, in stdio_client
+    |     yield read_stream, write_stream
+    |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 92, in main
+    |     async with ClientSession(read, write) as session:
+    |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\shared\session.py", line 238, in __aexit__
+    |     return await self._task_group.__aexit__(exc_type, exc_val, exc_tb)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "D:\ADK\Final\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 799, in __aexit__
+    |     raise BaseExceptionGroup(
+    | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+    +-+---------------- 1 ----------------
+      | Traceback (most recent call last):
+      |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 102, in main
+      |     await session.initialize()
+      |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\session.py", line 171, in initialize
+      |     result = await self.send_request(
+      |              ^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\shared\session.py", line 306, in send_request
+      |     raise McpError(response_or_error.error)
+      | mcp.shared.exceptions.McpError: Connection closed
+      +------------------------------------
+2026-05-19 10:28:29,934 | INFO | mcp_client | ========================================
+2026-05-19 10:28:29,934 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 10:28:29,935 | INFO | mcp_client | ========================================
+2026-05-19 11:01:16,148 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:01:16,150 | INFO | mcp_client | ========================================
+2026-05-19 11:01:16,152 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 11:01:16,152 | INFO | mcp_client | ========================================
+2026-05-19 11:01:16,153 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 11:01:16,153 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 11:01:16,153 | INFO | mcp_client | Path validation successful
+2026-05-19 11:01:16,154 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 11:01:16,154 | DEBUG | mcp_client | Command: python
+2026-05-19 11:01:16,155 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 11:01:16,155 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 11:01:16,155 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 11:01:16,228 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 11:01:16,228 | INFO | mcp_client | ClientSession created
+2026-05-19 11:01:16,229 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 11:01:21,231 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 11:01:21,232 | INFO | mcp_client | Fetching available tools...
+2026-05-19 11:01:21,261 | INFO | mcp_client | Total tools received: 4
+2026-05-19 11:01:21,261 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 11:01:21,262 | INFO | mcp_client | Tool found: get_health
+2026-05-19 11:01:21,263 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 11:01:21,263 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 11:01:21,265 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 11:01:24,237 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 11:01:24,239 | INFO | mcp_client | Test completed successfully
+2026-05-19 11:01:24,945 | INFO | mcp_client | ========================================
+2026-05-19 11:01:24,945 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 11:01:24,946 | INFO | mcp_client | ========================================
+2026-05-19 11:15:06,983 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:15:06,987 | INFO | mcp_client | ========================================
+2026-05-19 11:15:06,989 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 11:15:06,990 | INFO | mcp_client | ========================================
+2026-05-19 11:15:06,993 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 11:15:06,994 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 11:15:06,995 | INFO | mcp_client | Path validation successful
+2026-05-19 11:15:06,995 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 11:15:06,996 | DEBUG | mcp_client | Command: python
+2026-05-19 11:15:06,996 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 11:15:06,996 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 11:15:06,997 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 11:15:07,155 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 11:15:07,156 | INFO | mcp_client | ClientSession created
+2026-05-19 11:15:07,156 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 11:15:40,387 | ERROR | mcp_client | MCP CLIENT FAILED
+  + Exception Group Traceback (most recent call last):
+  |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 87, in main
+  |     async with stdio_client(params) as (read, write):
+  |   File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 222, in __aexit__
+  |     await self.gen.athrow(value)
+  |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\stdio\__init__.py", line 182, in stdio_client
+  |     async with (
+  |   File "D:\ADK\Final\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 799, in __aexit__
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Exception Group Traceback (most recent call last):
+    |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\stdio\__init__.py", line 189, in stdio_client
+    |     yield read_stream, write_stream
+    |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 89, in main
+    |     async with ClientSession(read, write) as session:
+    |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\shared\session.py", line 238, in __aexit__
+    |     return await self._task_group.__aexit__(exc_type, exc_val, exc_tb)
+    |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "D:\ADK\Final\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 799, in __aexit__
+    |     raise BaseExceptionGroup(
+    | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+    +-+---------------- 1 ----------------
+      | Traceback (most recent call last):
+      |   File "D:\ADK\Final\project_zip\test_mcp_client.py", line 98, in main
+      |     await session.initialize()
+      |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\client\session.py", line 171, in initialize
+      |     result = await self.send_request(
+      |              ^^^^^^^^^^^^^^^^^^^^^^^^
+      |   File "D:\ADK\Final\venv\Lib\site-packages\mcp\shared\session.py", line 306, in send_request
+      |     raise McpError(response_or_error.error)
+      | mcp.shared.exceptions.McpError: Connection closed
+      +------------------------------------
+2026-05-19 11:15:40,633 | INFO | mcp_client | ========================================
+2026-05-19 11:15:40,634 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 11:15:40,634 | INFO | mcp_client | ========================================
+2026-05-19 11:24:28,400 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:24:28,403 | INFO | mcp_client | ========================================
+2026-05-19 11:24:28,403 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 11:24:28,403 | INFO | mcp_client | ========================================
+2026-05-19 11:24:28,405 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 11:24:28,405 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 11:24:28,405 | INFO | mcp_client | Path validation successful
+2026-05-19 11:24:28,406 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 11:24:28,406 | DEBUG | mcp_client | Command: python
+2026-05-19 11:24:28,406 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 11:24:28,406 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 11:24:28,407 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 11:24:28,471 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 11:24:28,472 | INFO | mcp_client | ClientSession created
+2026-05-19 11:24:28,472 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 11:24:33,588 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 11:24:33,589 | INFO | mcp_client | Fetching available tools...
+2026-05-19 11:24:33,595 | INFO | mcp_client | Total tools received: 4
+2026-05-19 11:24:33,596 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 11:24:33,596 | INFO | mcp_client | Tool found: get_health
+2026-05-19 11:24:33,596 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 11:24:33,597 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 11:24:33,597 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 11:24:35,945 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 11:24:35,946 | INFO | mcp_client | Test completed successfully
+2026-05-19 11:24:36,619 | INFO | mcp_client | ========================================
+2026-05-19 11:24:36,619 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 11:24:36,620 | INFO | mcp_client | ========================================
+2026-05-19 11:35:08,528 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:35:08,532 | INFO | mcp_client | ========================================
+2026-05-19 11:35:08,532 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 11:35:08,532 | INFO | mcp_client | ========================================
+2026-05-19 11:35:08,534 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 11:35:08,534 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 11:35:08,534 | INFO | mcp_client | Path validation successful
+2026-05-19 11:35:08,535 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 11:35:08,535 | DEBUG | mcp_client | Command: python
+2026-05-19 11:35:08,535 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 11:35:08,536 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 11:35:08,536 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 11:35:08,616 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 11:35:08,617 | INFO | mcp_client | ClientSession created
+2026-05-19 11:35:08,618 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 11:35:13,764 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 11:35:13,764 | INFO | mcp_client | Fetching available tools...
+2026-05-19 11:35:13,773 | INFO | mcp_client | Total tools received: 6
+2026-05-19 11:35:13,774 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 11:35:13,775 | INFO | mcp_client | Tool found: get_health
+2026-05-19 11:35:13,776 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 11:35:13,776 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 11:35:13,777 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-19 11:35:13,778 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-19 11:35:13,779 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 11:35:16,961 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 11:35:16,963 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-19 11:35:17,582 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-19 11:35:17,590 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-19 11:35:18,178 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-19 11:35:18,179 | INFO | mcp_client | Test completed successfully
+2026-05-19 11:35:18,823 | INFO | mcp_client | ========================================
+2026-05-19 11:35:18,823 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 11:35:18,824 | INFO | mcp_client | ========================================
+2026-05-19 11:58:14,737 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:58:14,740 | INFO | mcp_client | ========================================
+2026-05-19 11:58:14,740 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 11:58:14,740 | INFO | mcp_client | ========================================
+2026-05-19 11:58:14,742 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 11:58:14,742 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 11:58:14,743 | INFO | mcp_client | Path validation successful
+2026-05-19 11:58:14,743 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 11:58:14,743 | DEBUG | mcp_client | Command: python
+2026-05-19 11:58:14,743 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 11:58:14,744 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 11:58:14,744 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 11:58:14,809 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 11:58:14,810 | INFO | mcp_client | ClientSession created
+2026-05-19 11:58:14,811 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 11:58:19,867 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 11:58:19,868 | INFO | mcp_client | Fetching available tools...
+2026-05-19 11:58:19,875 | INFO | mcp_client | Total tools received: 10
+2026-05-19 11:58:19,875 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 11:58:19,876 | INFO | mcp_client | Tool found: get_health
+2026-05-19 11:58:19,876 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 11:58:19,876 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 11:58:19,877 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-19 11:58:19,877 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-19 11:58:19,877 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-19 11:58:19,879 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-19 11:58:19,879 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-19 11:58:19,879 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-19 11:58:19,879 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 11:58:26,615 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 11:58:26,616 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-19 11:58:27,227 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-19 11:58:27,228 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-19 11:58:29,282 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-19 11:58:29,283 | INFO | mcp_client | Test completed successfully
+2026-05-19 11:58:29,936 | INFO | mcp_client | ========================================
+2026-05-19 11:58:29,936 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 11:58:29,937 | INFO | mcp_client | ========================================
+2026-05-19 13:51:22,395 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 13:51:22,396 | INFO | mcp_client | ========================================
+2026-05-19 13:51:22,397 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 13:51:22,397 | INFO | mcp_client | ========================================
+2026-05-19 13:51:22,397 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 13:51:22,397 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 13:51:22,398 | INFO | mcp_client | Path validation successful
+2026-05-19 13:51:22,399 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 13:51:22,399 | DEBUG | mcp_client | Command: python
+2026-05-19 13:51:22,399 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 13:51:22,400 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 13:51:22,400 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 13:51:22,437 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 13:51:22,437 | INFO | mcp_client | ClientSession created
+2026-05-19 13:51:22,438 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 13:51:25,911 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 13:51:25,912 | INFO | mcp_client | Fetching available tools...
+2026-05-19 13:51:25,916 | INFO | mcp_client | Total tools received: 10
+2026-05-19 13:51:25,916 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 13:51:25,916 | INFO | mcp_client | Tool found: get_health
+2026-05-19 13:51:25,917 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 13:51:25,917 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 13:51:25,917 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-19 13:51:25,918 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-19 13:51:25,918 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-19 13:51:25,918 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-19 13:51:25,918 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-19 13:51:25,918 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-19 13:51:25,919 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 13:51:26,859 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 13:51:26,860 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-19 13:51:27,150 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-19 13:51:27,150 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-19 13:51:27,441 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-19 13:51:27,442 | INFO | mcp_client | Test completed successfully
+2026-05-19 13:51:27,813 | INFO | mcp_client | ========================================
+2026-05-19 13:51:27,813 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 13:51:27,813 | INFO | mcp_client | ========================================
+2026-05-19 19:14:35,956 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 19:14:35,961 | INFO | mcp_client | ========================================
+2026-05-19 19:14:35,961 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 19:14:35,961 | INFO | mcp_client | ========================================
+2026-05-19 19:14:35,963 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 19:14:35,963 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 19:14:35,963 | INFO | mcp_client | Path validation successful
+2026-05-19 19:14:35,964 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 19:14:35,965 | DEBUG | mcp_client | Command: python
+2026-05-19 19:14:35,965 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 19:14:35,965 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 19:14:35,965 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 19:14:36,042 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 19:14:36,043 | INFO | mcp_client | ClientSession created
+2026-05-19 19:14:36,044 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 19:14:42,994 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 19:14:42,995 | INFO | mcp_client | Fetching available tools...
+2026-05-19 19:14:43,007 | INFO | mcp_client | Total tools received: 13
+2026-05-19 19:14:43,008 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 19:14:43,014 | INFO | mcp_client | Tool found: get_health
+2026-05-19 19:14:43,015 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 19:14:43,015 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 19:14:43,016 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-19 19:14:43,016 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-19 19:14:43,016 | INFO | mcp_client | Tool found: recent_errors
+2026-05-19 19:14:43,017 | INFO | mcp_client | Tool found: search_logs_dsl
+2026-05-19 19:14:43,017 | INFO | mcp_client | Tool found: get_index_mapping
+2026-05-19 19:14:43,017 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-19 19:14:43,018 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-19 19:14:43,018 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-19 19:14:43,018 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-19 19:14:43,018 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 19:14:45,268 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 19:14:45,269 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-19 19:14:45,607 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-19 19:14:45,611 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-19 19:14:45,995 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-19 19:14:46,007 | INFO | mcp_client | Test completed successfully
+2026-05-19 19:14:46,785 | INFO | mcp_client | ========================================
+2026-05-19 19:14:46,786 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 19:14:46,786 | INFO | mcp_client | ========================================
+2026-05-19 19:31:07,806 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 19:31:07,809 | INFO | mcp_client | ========================================
+2026-05-19 19:31:07,809 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-19 19:31:07,810 | INFO | mcp_client | ========================================
+2026-05-19 19:31:07,811 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-19 19:31:07,811 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-19 19:31:07,812 | INFO | mcp_client | Path validation successful
+2026-05-19 19:31:07,812 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-19 19:31:07,812 | DEBUG | mcp_client | Command: python
+2026-05-19 19:31:07,812 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-19 19:31:07,813 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-19 19:31:07,813 | INFO | mcp_client | Connecting to MCP server...
+2026-05-19 19:31:07,886 | INFO | mcp_client | STDIO client connected successfully
+2026-05-19 19:31:07,886 | INFO | mcp_client | ClientSession created
+2026-05-19 19:31:07,887 | INFO | mcp_client | Initializing MCP session...
+2026-05-19 19:31:12,711 | INFO | mcp_client | MCP session initialized successfully
+2026-05-19 19:31:12,712 | INFO | mcp_client | Fetching available tools...
+2026-05-19 19:31:12,721 | INFO | mcp_client | Total tools received: 13
+2026-05-19 19:31:12,721 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-19 19:31:12,721 | INFO | mcp_client | Tool found: get_health
+2026-05-19 19:31:12,722 | INFO | mcp_client | Tool found: list_agents
+2026-05-19 19:31:12,723 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-19 19:31:12,723 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-19 19:31:12,724 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-19 19:31:12,724 | INFO | mcp_client | Tool found: recent_errors
+2026-05-19 19:31:12,724 | INFO | mcp_client | Tool found: search_logs_dsl
+2026-05-19 19:31:12,724 | INFO | mcp_client | Tool found: get_index_mapping
+2026-05-19 19:31:12,724 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-19 19:31:12,725 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-19 19:31:12,725 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-19 19:31:12,725 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-19 19:31:12,725 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-19 19:31:14,057 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-19 19:31:14,059 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-19 19:31:14,462 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-19 19:31:14,463 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-19 19:31:14,872 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-19 19:31:14,876 | INFO | mcp_client | Test completed successfully
+2026-05-19 19:31:15,715 | INFO | mcp_client | ========================================
+2026-05-19 19:31:15,716 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-19 19:31:15,716 | INFO | mcp_client | ========================================
+2026-05-20 10:21:49,161 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-20 10:21:49,162 | INFO | mcp_client | ========================================
+2026-05-20 10:21:49,163 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-20 10:21:49,163 | INFO | mcp_client | ========================================
+2026-05-20 10:21:49,163 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-20 10:21:49,163 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-20 10:21:49,164 | INFO | mcp_client | Path validation successful
+2026-05-20 10:21:49,164 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-20 10:21:49,164 | DEBUG | mcp_client | Command: python
+2026-05-20 10:21:49,164 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-20 10:21:49,164 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-20 10:21:49,164 | INFO | mcp_client | Connecting to MCP server...
+2026-05-20 10:21:49,201 | INFO | mcp_client | STDIO client connected successfully
+2026-05-20 10:21:49,202 | INFO | mcp_client | ClientSession created
+2026-05-20 10:21:49,202 | INFO | mcp_client | Initializing MCP session...
+2026-05-20 10:21:51,171 | INFO | mcp_client | MCP session initialized successfully
+2026-05-20 10:21:51,172 | INFO | mcp_client | Fetching available tools...
+2026-05-20 10:21:51,175 | INFO | mcp_client | Total tools received: 13
+2026-05-20 10:21:51,175 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-20 10:21:51,175 | INFO | mcp_client | Tool found: get_health
+2026-05-20 10:21:51,176 | INFO | mcp_client | Tool found: list_agents
+2026-05-20 10:21:51,176 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-20 10:21:51,176 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-20 10:21:51,176 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-20 10:21:51,177 | INFO | mcp_client | Tool found: recent_errors
+2026-05-20 10:21:51,177 | INFO | mcp_client | Tool found: search_logs_dsl
+2026-05-20 10:21:51,177 | INFO | mcp_client | Tool found: get_index_mapping
+2026-05-20 10:21:51,177 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-20 10:21:51,177 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-20 10:21:51,177 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-20 10:21:51,177 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-20 10:21:51,177 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-20 10:21:52,564 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-20 10:21:52,564 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-20 10:21:52,963 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-20 10:21:52,963 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-20 10:21:53,307 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-20 10:21:53,308 | INFO | mcp_client | Test completed successfully
+2026-05-20 10:21:53,693 | INFO | mcp_client | ========================================
+2026-05-20 10:21:53,693 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-20 10:21:53,693 | INFO | mcp_client | ========================================
+2026-05-20 13:10:07,555 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-20 13:10:07,558 | INFO | mcp_client | ========================================
+2026-05-20 13:10:07,559 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-20 13:10:07,559 | INFO | mcp_client | ========================================
+2026-05-20 13:10:07,561 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-20 13:10:07,561 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-20 13:10:07,562 | INFO | mcp_client | Path validation successful
+2026-05-20 13:10:07,564 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-20 13:10:07,564 | DEBUG | mcp_client | Command: python
+2026-05-20 13:10:07,564 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-20 13:10:07,565 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-20 13:10:07,565 | INFO | mcp_client | Connecting to MCP server...
+2026-05-20 13:10:07,645 | INFO | mcp_client | STDIO client connected successfully
+2026-05-20 13:10:07,646 | INFO | mcp_client | ClientSession created
+2026-05-20 13:10:07,646 | INFO | mcp_client | Initializing MCP session...
+2026-05-20 13:10:14,141 | INFO | mcp_client | MCP session initialized successfully
+2026-05-20 13:10:14,142 | INFO | mcp_client | Fetching available tools...
+2026-05-20 13:10:14,153 | INFO | mcp_client | Total tools received: 13
+2026-05-20 13:10:14,154 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-20 13:10:14,155 | INFO | mcp_client | Tool found: get_health
+2026-05-20 13:10:14,155 | INFO | mcp_client | Tool found: list_agents
+2026-05-20 13:10:14,155 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-20 13:10:14,156 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-20 13:10:14,156 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-20 13:10:14,157 | INFO | mcp_client | Tool found: recent_errors
+2026-05-20 13:10:14,157 | INFO | mcp_client | Tool found: search_logs_dsl
+2026-05-20 13:10:14,158 | INFO | mcp_client | Tool found: get_index_mapping
+2026-05-20 13:10:14,159 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-20 13:10:14,159 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-20 13:10:14,160 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-20 13:10:14,160 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-20 13:10:14,162 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-20 13:10:16,349 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-20 13:10:16,351 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-20 13:10:16,748 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-20 13:10:16,749 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-20 13:10:17,235 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-20 13:10:17,236 | INFO | mcp_client | Test completed successfully
+2026-05-20 13:10:18,145 | INFO | mcp_client | ========================================
+2026-05-20 13:10:18,145 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-20 13:10:18,147 | INFO | mcp_client | ========================================
+2026-05-21 11:40:25,326 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 11:40:25,329 | INFO | mcp_client | ========================================
+2026-05-21 11:40:25,330 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-21 11:40:25,330 | INFO | mcp_client | ========================================
+2026-05-21 11:40:25,332 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-21 11:40:25,332 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-21 11:40:25,332 | INFO | mcp_client | Path validation successful
+2026-05-21 11:40:25,334 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-21 11:40:25,334 | DEBUG | mcp_client | Command: python
+2026-05-21 11:40:25,334 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-21 11:40:25,334 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-21 11:40:25,335 | INFO | mcp_client | Connecting to MCP server...
+2026-05-21 11:40:25,462 | INFO | mcp_client | STDIO client connected successfully
+2026-05-21 11:40:25,463 | INFO | mcp_client | ClientSession created
+2026-05-21 11:40:25,463 | INFO | mcp_client | Initializing MCP session...
+2026-05-21 11:40:31,368 | INFO | mcp_client | MCP session initialized successfully
+2026-05-21 11:40:31,368 | INFO | mcp_client | Fetching available tools...
+2026-05-21 11:40:31,377 | INFO | mcp_client | Total tools received: 13
+2026-05-21 11:40:31,378 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-21 11:40:31,378 | INFO | mcp_client | Tool found: get_health
+2026-05-21 11:40:31,378 | INFO | mcp_client | Tool found: list_agents
+2026-05-21 11:40:31,379 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-21 11:40:31,379 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-21 11:40:31,379 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-21 11:40:31,379 | INFO | mcp_client | Tool found: recent_errors
+2026-05-21 11:40:31,380 | INFO | mcp_client | Tool found: search_logs_dsl
+2026-05-21 11:40:31,380 | INFO | mcp_client | Tool found: get_index_mapping
+2026-05-21 11:40:31,380 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-21 11:40:31,380 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-21 11:40:31,380 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-21 11:40:31,381 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-21 11:40:31,381 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-21 11:40:31,389 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-21 11:40:31,390 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-21 11:40:31,398 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-21 11:40:31,398 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-21 11:40:31,408 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-21 11:40:31,409 | INFO | mcp_client | Test completed successfully
+2026-05-21 11:40:32,279 | INFO | mcp_client | ========================================
+2026-05-21 11:40:32,279 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-21 11:40:32,280 | INFO | mcp_client | ========================================
+2026-05-21 11:43:28,559 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 11:43:28,562 | INFO | mcp_client | ========================================
+2026-05-21 11:43:28,562 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-21 11:43:28,562 | INFO | mcp_client | ========================================
+2026-05-21 11:43:28,565 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-21 11:43:28,565 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-21 11:43:28,566 | INFO | mcp_client | Path validation successful
+2026-05-21 11:43:28,566 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-21 11:43:28,567 | DEBUG | mcp_client | Command: python
+2026-05-21 11:43:28,567 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-21 11:43:28,568 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-21 11:43:28,568 | INFO | mcp_client | Connecting to MCP server...
+2026-05-21 11:43:28,630 | INFO | mcp_client | STDIO client connected successfully
+2026-05-21 11:43:28,631 | INFO | mcp_client | ClientSession created
+2026-05-21 11:43:28,631 | INFO | mcp_client | Initializing MCP session...
+2026-05-21 11:43:33,958 | INFO | mcp_client | MCP session initialized successfully
+2026-05-21 11:43:33,958 | INFO | mcp_client | Fetching available tools...
+2026-05-21 11:43:33,979 | INFO | mcp_client | Total tools received: 13
+2026-05-21 11:43:33,980 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-21 11:43:33,981 | INFO | mcp_client | Tool found: get_health
+2026-05-21 11:43:33,982 | INFO | mcp_client | Tool found: list_agents
+2026-05-21 11:43:33,982 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-21 11:43:33,982 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-21 11:43:33,983 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-21 11:43:33,983 | INFO | mcp_client | Tool found: recent_errors
+2026-05-21 11:43:33,984 | INFO | mcp_client | Tool found: search_logs_dsl
+2026-05-21 11:43:33,984 | INFO | mcp_client | Tool found: get_index_mapping
+2026-05-21 11:43:33,984 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-21 11:43:33,984 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-21 11:43:33,985 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-21 11:43:33,985 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-21 11:43:33,986 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-21 11:43:33,996 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-21 11:43:33,998 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-21 11:43:34,006 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-21 11:43:34,007 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-21 11:43:34,019 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-21 11:43:34,020 | INFO | mcp_client | Test completed successfully
+2026-05-21 11:43:34,807 | INFO | mcp_client | ========================================
+2026-05-21 11:43:34,807 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-21 11:43:34,808 | INFO | mcp_client | ========================================
+2026-05-21 11:44:19,005 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 11:44:19,008 | INFO | mcp_client | ========================================
+2026-05-21 11:44:19,008 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-21 11:44:19,009 | INFO | mcp_client | ========================================
+2026-05-21 11:44:19,010 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-21 11:44:19,011 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-21 11:44:19,011 | INFO | mcp_client | Path validation successful
+2026-05-21 11:44:19,011 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-21 11:44:19,011 | DEBUG | mcp_client | Command: python
+2026-05-21 11:44:19,012 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-21 11:44:19,012 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-21 11:44:19,012 | INFO | mcp_client | Connecting to MCP server...
+2026-05-21 11:44:19,096 | INFO | mcp_client | STDIO client connected successfully
+2026-05-21 11:44:19,096 | INFO | mcp_client | ClientSession created
+2026-05-21 11:44:19,097 | INFO | mcp_client | Initializing MCP session...
+2026-05-21 11:44:23,873 | INFO | mcp_client | MCP session initialized successfully
+2026-05-21 11:44:23,874 | INFO | mcp_client | Fetching available tools...
+2026-05-21 11:44:23,881 | INFO | mcp_client | Total tools received: 13
+2026-05-21 11:44:23,883 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-21 11:44:23,883 | INFO | mcp_client | Tool found: get_health
+2026-05-21 11:44:23,883 | INFO | mcp_client | Tool found: list_agents
+2026-05-21 11:44:23,883 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-21 11:44:23,884 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-21 11:44:23,884 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-21 11:44:23,884 | INFO | mcp_client | Tool found: recent_errors
+2026-05-21 11:44:23,885 | INFO | mcp_client | Tool found: search_logs_dsl
+2026-05-21 11:44:23,885 | INFO | mcp_client | Tool found: get_index_mapping
+2026-05-21 11:44:23,886 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-21 11:44:23,887 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-21 11:44:23,887 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-21 11:44:23,888 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-21 11:44:23,888 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-21 11:44:26,131 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-21 11:44:26,138 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-21 11:44:26,715 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-21 11:44:26,720 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-21 11:44:27,328 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-21 11:44:27,329 | INFO | mcp_client | Test completed successfully
+2026-05-21 11:44:28,021 | INFO | mcp_client | ========================================
+2026-05-21 11:44:28,021 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-21 11:44:28,021 | INFO | mcp_client | ========================================
+2026-05-21 11:44:50,287 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 11:44:50,290 | INFO | mcp_client | ========================================
+2026-05-21 11:44:50,290 | INFO | mcp_client | STARTING MCP CLIENT
+2026-05-21 11:44:50,291 | INFO | mcp_client | ========================================
+2026-05-21 11:44:50,293 | INFO | mcp_client | Project root: D:\ADK\Final\project_zip
+2026-05-21 11:44:50,295 | INFO | mcp_client | MCP server file: D:\ADK\Final\project_zip\mcp_proxy.py
+2026-05-21 11:44:50,296 | INFO | mcp_client | Path validation successful
+2026-05-21 11:44:50,298 | INFO | mcp_client | Created MCP stdio parameters
+2026-05-21 11:44:50,298 | DEBUG | mcp_client | Command: python
+2026-05-21 11:44:50,299 | DEBUG | mcp_client | Args: ['D:\\ADK\\Final\\project_zip\\mcp_proxy.py']
+2026-05-21 11:44:50,299 | DEBUG | mcp_client | CWD: D:\ADK\Final\project_zip
+2026-05-21 11:44:50,300 | INFO | mcp_client | Connecting to MCP server...
+2026-05-21 11:44:50,364 | INFO | mcp_client | STDIO client connected successfully
+2026-05-21 11:44:50,365 | INFO | mcp_client | ClientSession created
+2026-05-21 11:44:50,365 | INFO | mcp_client | Initializing MCP session...
+2026-05-21 11:44:55,921 | INFO | mcp_client | MCP session initialized successfully
+2026-05-21 11:44:55,921 | INFO | mcp_client | Fetching available tools...
+2026-05-21 11:44:55,929 | INFO | mcp_client | Total tools received: 13
+2026-05-21 11:44:55,931 | INFO | mcp_client | Tool found: analyze_logs
+2026-05-21 11:44:55,931 | INFO | mcp_client | Tool found: get_health
+2026-05-21 11:44:55,931 | INFO | mcp_client | Tool found: list_agents
+2026-05-21 11:44:55,931 | INFO | mcp_client | Tool found: ping_elasticsearch
+2026-05-21 11:44:55,931 | INFO | mcp_client | Tool found: list_elasticsearch_indices
+2026-05-21 11:44:55,932 | INFO | mcp_client | Tool found: search_elasticsearch_logs
+2026-05-21 11:44:55,932 | INFO | mcp_client | Tool found: recent_errors
+2026-05-21 11:44:55,932 | INFO | mcp_client | Tool found: search_logs_dsl
+2026-05-21 11:44:55,932 | INFO | mcp_client | Tool found: get_index_mapping
+2026-05-21 11:44:55,933 | INFO | mcp_client | Tool found: search_json_logs
+2026-05-21 11:44:55,933 | INFO | mcp_client | Tool found: search_chromadb_logs
+2026-05-21 11:44:55,933 | INFO | mcp_client | Tool found: retrieve_logs_auto
+2026-05-21 11:44:55,934 | INFO | mcp_client | Tool found: index_log_to_elasticsearch
+2026-05-21 11:44:55,934 | INFO | mcp_client | Calling ping_elasticsearch tool...
+2026-05-21 11:44:57,752 | INFO | mcp_client | ping_elasticsearch completed successfully
+2026-05-21 11:44:57,754 | INFO | mcp_client | Calling list_elasticsearch_indices tool...
+2026-05-21 11:44:58,362 | INFO | mcp_client | list_elasticsearch_indices completed successfully
+2026-05-21 11:44:58,364 | INFO | mcp_client | Calling search_elasticsearch_logs tool...
+2026-05-21 11:44:58,903 | INFO | mcp_client | search_elasticsearch_logs completed successfully
+2026-05-21 11:44:58,904 | INFO | mcp_client | Test completed successfully
+2026-05-21 11:44:59,686 | INFO | mcp_client | ========================================
+2026-05-21 11:44:59,688 | INFO | mcp_client | MCP CLIENT STOPPED
+2026-05-21 11:44:59,688 | INFO | mcp_client | ========================================

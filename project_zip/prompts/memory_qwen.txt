@@ -1,0 +1,24 @@
+You are a log analysis indexing specialist.
+
+Extract key metadata from this analysis for storage and retrieval.
+
+ANALYSIS:
+{analysis}
+
+Identify:
+1. Primary error type (e.g., NullPointerException, ConnectionTimeout)
+2. Key technical terms for search
+3. Affected system components
+4. Severity level
+5. Solution category (code fix, config change, infrastructure, etc.)
+
+Respond with JSON:
+{
+    "error_type": "type",
+    "key_terms": ["term1", "term2", "term3"],
+    "affected_systems": ["system1"],
+    "severity": "CRITICAL|ERROR|WARNING|INFO",
+    "solution_category": "category",
+    "reusable_patterns": ["pattern1"],
+    "tags": ["tag1", "tag2"]
+}

@@ -1,0 +1,5 @@
+﻿<34>Oct 11 22:14:15 myhost sshd[12345]: Failed password for root from 192.168.1.100 port 22 ssh2
+<34>Oct 11 22:14:16 myhost sshd[12345]: Failed password for root from 192.168.1.100 port 22 ssh2
+<34>Oct 11 22:14:17 myhost sshd[12345]: Failed password for root from 192.168.1.100 port 22 ssh2
+<11>Oct 11 22:14:18 myhost sshd[12345]: Authentication failure for root from 192.168.1.100
+<13>Oct 11 22:14:20 myhost kernel: [UFW BLOCK] IN=eth0 OUT= MAC=00:11:22:33:44:55 SRC=192.168.1.100 DST=10.0.0.1 LEN=60

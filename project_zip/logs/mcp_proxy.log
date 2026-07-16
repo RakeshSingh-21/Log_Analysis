@@ -1,0 +1,700 @@
+2026-05-19 10:28:29,345 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 10:28:29,346 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 10:29:46,032 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 10:29:46,033 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 10:30:07,398 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 10:30:07,399 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 10:42:22,376 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 10:42:22,377 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 10:46:14,547 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 10:46:14,571 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 10:49:50,586 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 10:49:50,587 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 10:49:50,587 | INFO | mcp_proxy | .env exists: True
+2026-05-19 10:49:50,588 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 10:49:50,588 | INFO | mcp_proxy | ELASTICSEARCH_API_KEY exists: False
+2026-05-19 10:49:50,588 | INFO | mcp_proxy | ELASTICSEARCH_INDEX: None
+2026-05-19 10:49:50,590 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 10:49:51,210 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 10:49:51,211 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 10:49:51,212 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 10:49:51,214 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 10:49:51,253 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 10:50:52,937 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 10:50:52,938 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 10:50:52,939 | INFO | mcp_proxy | .env exists: True
+2026-05-19 10:50:52,940 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 10:50:52,940 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 10:50:52,940 | INFO | mcp_proxy | ELASTICSEARCH_INDEX: None
+2026-05-19 10:50:52,941 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 10:50:53,567 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 10:50:53,568 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 10:50:53,569 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 10:50:53,573 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 10:50:53,585 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 10:51:40,695 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 10:51:40,696 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 10:51:40,697 | INFO | mcp_proxy | .env exists: True
+2026-05-19 10:51:40,697 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 10:51:40,698 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 10:51:40,698 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 10:51:40,699 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 10:51:41,242 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 10:51:41,244 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 10:51:41,244 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 10:51:41,246 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 10:51:41,253 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 10:58:46,556 | DEBUG | mcp.server.lowlevel.server | Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-05-19 10:58:46,564 | ERROR | mcp.server.lowlevel.server | Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-05-19 10:58:54,244 | DEBUG | mcp.server.lowlevel.server | Received message: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-05-19 10:58:54,247 | ERROR | mcp.server.lowlevel.server | Received exception from stream: 1 validation error for JSONRPCMessage
+  Invalid JSON: EOF while parsing a value at line 2 column 0 [type=json_invalid, input_value='\n', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.12/v/json_invalid
+2026-05-19 11:01:20,642 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 11:01:20,642 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 11:01:20,643 | INFO | mcp_proxy | .env exists: True
+2026-05-19 11:01:20,643 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 11:01:20,644 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 11:01:20,644 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 11:01:20,644 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 11:01:21,174 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 11:01:21,175 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 11:01:21,176 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:01:21,179 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 11:01:21,190 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 11:01:21,241 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-19 11:01:21,244 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000017CFF4399A0>
+2026-05-19 11:01:21,245 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-19 11:01:21,246 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-19 11:01:21,257 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:01:21,270 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000017CFFBCFDA0>
+2026-05-19 11:01:21,271 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 11:01:21,271 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 11:01:21,275 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-19 11:01:21,275 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 11:01:21,276 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-19 11:01:24,165 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:401 duration:2.891s]
+2026-05-19 11:01:24,167 | ERROR | mcp_proxy | Tool failed: ping_elasticsearch
+Traceback (most recent call last):
+  File "D:\ADK\Final\project_zip\mcp_proxy.py", line 112, in call_tool
+    info = await es_client.info()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ADK\Final\venv\Lib\site-packages\elasticsearch\_async\client\__init__.py", line 3028, in info
+    return await self.perform_request(  # type: ignore[return-value]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ADK\Final\venv\Lib\site-packages\elasticsearch\_async\client\_base.py", line 272, in perform_request
+    response = await self._perform_request(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ADK\Final\venv\Lib\site-packages\elasticsearch\_async\client\_base.py", line 356, in _perform_request
+    raise HTTP_EXCEPTIONS.get(meta.status, ApiError)(
+elasticsearch.AuthenticationException: AuthenticationException(401, 'security_exception', 'unable to authenticate with provided credentials and anonymous access is not allowed for this request')
+2026-05-19 11:01:24,234 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:01:24,396 | ERROR | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000017CFFC20C80>
+2026-05-19 11:01:24,401 | ERROR | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000017CFFBEA930>, 6312.937)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000017CFFC20CB0>
+2026-05-19 11:15:39,564 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 11:15:39,566 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 11:15:39,567 | INFO | mcp_proxy | .env exists: True
+2026-05-19 11:15:39,567 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 11:15:39,568 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 11:15:39,568 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 11:15:39,569 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 11:24:33,001 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 11:24:33,002 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 11:24:33,003 | INFO | mcp_proxy | .env exists: True
+2026-05-19 11:24:33,003 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 11:24:33,003 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 11:24:33,004 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 11:24:33,004 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 11:24:33,562 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 11:24:33,563 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 11:24:33,564 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:24:33,566 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 11:24:33,575 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 11:24:33,590 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-19 11:24:33,592 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000228389DA210>
+2026-05-19 11:24:33,592 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-19 11:24:33,593 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-19 11:24:33,593 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:24:33,600 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000022838E144D0>
+2026-05-19 11:24:33,601 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 11:24:33,601 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 11:24:33,603 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-19 11:24:33,603 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 11:24:33,603 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-19 11:24:35,935 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:200 duration:2.328s]
+2026-05-19 11:24:35,937 | INFO | mcp_proxy | Elasticsearch ping successful
+2026-05-19 11:24:35,941 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:24:36,093 | ERROR | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000022838AC91F0>
+2026-05-19 11:24:36,096 | ERROR | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000022838E4A930>, 7704.703)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000022838E84B90>
+2026-05-19 11:35:13,231 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 11:35:13,231 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 11:35:13,232 | INFO | mcp_proxy | .env exists: True
+2026-05-19 11:35:13,232 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 11:35:13,232 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 11:35:13,232 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 11:35:13,233 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 11:35:13,735 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 11:35:13,736 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 11:35:13,737 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:35:13,739 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 11:35:13,751 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 11:35:13,767 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-19 11:35:13,768 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000002E22F862F30>
+2026-05-19 11:35:13,769 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-19 11:35:13,770 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-19 11:35:13,771 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:35:13,782 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000002E22FC1FF20>
+2026-05-19 11:35:13,783 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 11:35:13,784 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 11:35:13,785 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-19 11:35:13,787 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 11:35:13,787 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-19 11:35:16,950 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:200 duration:3.172s]
+2026-05-19 11:35:16,951 | INFO | mcp_proxy | Elasticsearch ping successful
+2026-05-19 11:35:16,955 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:35:16,970 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000002E22FC660F0>
+2026-05-19 11:35:16,972 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 11:35:16,973 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 11:35:16,976 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-19 11:35:16,989 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 11:35:17,572 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/_cat/indices?format=json [status:200 duration:0.593s]
+2026-05-19 11:35:17,575 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:35:17,594 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000002E22FCA0800>
+2026-05-19 11:35:17,596 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 11:35:17,609 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 11:35:17,623 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-19 11:35:17,623 | DEBUG | mcp_proxy | Tool arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-19 11:35:18,173 | INFO | elastic_transport.transport | POST https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/logs-*/_search [status:200 duration:0.547s]
+2026-05-19 11:35:18,174 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:35:18,337 | ERROR | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000002E22FCF2990>
+2026-05-19 11:35:18,340 | ERROR | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000002E22FCC8050>, 8346.937)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000002E22FCF29C0>
+2026-05-19 11:58:19,411 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 11:58:19,412 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 11:58:19,412 | INFO | mcp_proxy | .env exists: True
+2026-05-19 11:58:19,412 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 11:58:19,412 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 11:58:19,413 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 11:58:19,413 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 11:58:19,846 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 11:58:19,847 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 11:58:19,847 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 11:58:19,849 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 11:58:19,856 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 11:58:19,870 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-19 11:58:19,871 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001E1FE7742C0>
+2026-05-19 11:58:19,871 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-19 11:58:19,872 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-19 11:58:19,872 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:58:19,882 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001E1FE6E2F00>
+2026-05-19 11:58:19,882 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 11:58:19,883 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 11:58:19,885 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-19 11:58:19,885 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 11:58:19,885 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-19 11:58:26,610 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:200 duration:6.719s]
+2026-05-19 11:58:26,611 | INFO | mcp_proxy | Elasticsearch ping successful
+2026-05-19 11:58:26,613 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:58:26,619 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001E1FE774560>
+2026-05-19 11:58:26,620 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 11:58:26,620 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 11:58:26,622 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-19 11:58:26,622 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 11:58:26,623 | INFO | mcp_proxy | Listing Elasticsearch indices...
+2026-05-19 11:58:27,222 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/_cat/indices?format=json [status:200 duration:0.594s]
+2026-05-19 11:58:27,224 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:58:27,230 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001E1FE719AC0>
+2026-05-19 11:58:27,231 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 11:58:27,232 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 11:58:27,235 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-19 11:58:27,236 | DEBUG | mcp_proxy | Tool arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-19 11:58:27,236 | INFO | mcp_proxy | Searching Elasticsearch logs | index=logs-* | query=error OR exception OR traceback
+2026-05-19 11:58:29,278 | INFO | elastic_transport.transport | POST https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/logs-*/_search [status:200 duration:2.046s]
+2026-05-19 11:58:29,279 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 11:58:29,421 | ERROR | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001E1FE7DD370>
+2026-05-19 11:58:29,425 | ERROR | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x000001E1FE7A06B0>, 9738.046)])']
+connector: <aiohttp.connector.TCPConnector object at 0x000001E1FE7DD340>
+2026-05-19 13:51:25,664 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 13:51:25,665 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 13:51:25,665 | INFO | mcp_proxy | .env exists: True
+2026-05-19 13:51:25,665 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 13:51:25,665 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 13:51:25,665 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 13:51:25,666 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 13:51:25,897 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 13:51:25,897 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 13:51:25,898 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 13:51:25,899 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 13:51:25,904 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 13:51:25,913 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-19 13:51:25,913 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000013C08F4D850>
+2026-05-19 13:51:25,914 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-19 13:51:25,914 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-19 13:51:25,915 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 13:51:25,920 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000013C08D5F320>
+2026-05-19 13:51:25,920 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 13:51:25,920 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 13:51:25,921 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-19 13:51:25,921 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 13:51:25,921 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-19 13:51:26,856 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:200 duration:0.938s]
+2026-05-19 13:51:26,856 | INFO | mcp_proxy | Elasticsearch ping successful
+2026-05-19 13:51:26,857 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 13:51:26,861 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000013C08B51CA0>
+2026-05-19 13:51:26,861 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 13:51:26,861 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 13:51:26,862 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-19 13:51:26,862 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 13:51:26,862 | INFO | mcp_proxy | Listing Elasticsearch indices...
+2026-05-19 13:51:27,147 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/_cat/indices?format=json [status:200 duration:0.281s]
+2026-05-19 13:51:27,148 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 13:51:27,151 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000013C08EA8BC0>
+2026-05-19 13:51:27,152 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 13:51:27,152 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 13:51:27,153 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-19 13:51:27,153 | DEBUG | mcp_proxy | Tool arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-19 13:51:27,153 | INFO | mcp_proxy | Searching Elasticsearch logs | index=logs-* | query=error OR exception OR traceback
+2026-05-19 13:51:27,438 | INFO | elastic_transport.transport | POST https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/logs-*/_search [status:200 duration:0.282s]
+2026-05-19 13:51:27,439 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 13:51:27,517 | ERROR | asyncio | Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000013C0933D3D0>
+2026-05-19 13:51:27,518 | ERROR | asyncio | Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x0000013C093006B0>, 16516.203)])']
+connector: <aiohttp.connector.TCPConnector object at 0x0000013C0933D3A0>
+2026-05-19 18:29:10,741 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 18:29:10,742 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 18:29:10,743 | INFO | mcp_proxy | .env exists: True
+2026-05-19 18:29:10,744 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 18:29:10,744 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 18:29:10,745 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 18:29:10,745 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 18:29:11,317 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 18:29:11,318 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 18:29:11,319 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 18:29:11,329 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 18:29:11,344 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 19:14:23,308 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-19 19:14:42,387 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 19:14:42,388 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 19:14:42,389 | INFO | mcp_proxy | .env exists: True
+2026-05-19 19:14:42,389 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 19:14:42,389 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 19:14:42,390 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 19:14:42,390 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 19:14:42,944 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 19:14:42,945 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 19:14:42,946 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 19:14:42,948 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 19:14:42,957 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 19:14:42,996 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-19 19:14:42,998 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000002302E6F1B20>
+2026-05-19 19:14:42,999 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-19 19:14:43,000 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-19 19:14:43,002 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 19:14:43,022 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000002302E7A4380>
+2026-05-19 19:14:43,023 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 19:14:43,023 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 19:14:43,026 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-19 19:14:43,026 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 19:14:43,027 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-19 19:14:45,261 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:200 duration:2.235s]
+2026-05-19 19:14:45,262 | INFO | mcp_proxy | Elasticsearch ping successful
+2026-05-19 19:14:45,264 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 19:14:45,272 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000002302EBCA090>
+2026-05-19 19:14:45,272 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 19:14:45,273 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 19:14:45,275 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-19 19:14:45,276 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 19:14:45,276 | INFO | mcp_proxy | Listing Elasticsearch indices...
+2026-05-19 19:14:45,595 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/_cat/indices/*?format=json [status:200 duration:0.313s]
+2026-05-19 19:14:45,599 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 19:14:45,641 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000002302E7F8E90>
+2026-05-19 19:14:45,642 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 19:14:45,643 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 19:14:45,646 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-19 19:14:45,646 | DEBUG | mcp_proxy | Tool arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-19 19:14:45,647 | INFO | mcp_proxy | Searching Elasticsearch logs | index=logs-* | query=error OR exception OR traceback
+2026-05-19 19:14:45,983 | INFO | elastic_transport.transport | POST https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/logs-*/_search [status:200 duration:0.344s]
+2026-05-19 19:14:45,986 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 19:14:46,021 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-19 19:31:12,123 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-19 19:31:12,124 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-19 19:31:12,124 | INFO | mcp_proxy | .env exists: True
+2026-05-19 19:31:12,125 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-19 19:31:12,125 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-19 19:31:12,125 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-19 19:31:12,125 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-19 19:31:12,681 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-19 19:31:12,683 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-19 19:31:12,683 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-19 19:31:12,686 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-19 19:31:12,697 | INFO | mcp_proxy | STDIO streams created
+2026-05-19 19:31:12,713 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-19 19:31:12,715 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000232FF0E9700>
+2026-05-19 19:31:12,716 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-19 19:31:12,717 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-19 19:31:12,718 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 19:31:12,727 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000232FF673CE0>
+2026-05-19 19:31:12,728 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 19:31:12,728 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 19:31:12,729 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-19 19:31:12,730 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 19:31:12,730 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-19 19:31:14,047 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:200 duration:1.312s]
+2026-05-19 19:31:14,048 | INFO | mcp_proxy | Elasticsearch ping successful
+2026-05-19 19:31:14,051 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 19:31:14,064 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000232FF673B30>
+2026-05-19 19:31:14,066 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 19:31:14,067 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 19:31:14,071 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-19 19:31:14,072 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-19 19:31:14,073 | INFO | mcp_proxy | Listing Elasticsearch indices...
+2026-05-19 19:31:14,457 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/_cat/indices/*?format=json [status:200 duration:0.375s]
+2026-05-19 19:31:14,459 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 19:31:14,466 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000232FEE00EC0>
+2026-05-19 19:31:14,466 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-19 19:31:14,467 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-19 19:31:14,470 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-19 19:31:14,471 | DEBUG | mcp_proxy | Tool arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-19 19:31:14,472 | INFO | mcp_proxy | Searching Elasticsearch logs | index=logs-* | query=error OR exception OR traceback
+2026-05-19 19:31:14,865 | INFO | elastic_transport.transport | POST https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/logs-*/_search [status:200 duration:0.391s]
+2026-05-19 19:31:14,867 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-19 19:31:14,886 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-20 09:57:54,692 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-20 09:57:54,692 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-20 09:57:54,692 | INFO | mcp_proxy | .env exists: True
+2026-05-20 09:57:54,693 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-20 09:57:54,693 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-20 09:57:54,693 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-20 09:57:54,693 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-20 09:57:54,962 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-20 09:57:54,962 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-20 09:57:54,963 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-20 09:57:54,968 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-20 09:57:54,975 | INFO | mcp_proxy | STDIO streams created
+2026-05-20 10:13:01,416 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-20 10:14:04,686 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-20 10:14:04,687 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-20 10:14:04,687 | INFO | mcp_proxy | .env exists: True
+2026-05-20 10:14:04,687 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-20 10:14:04,687 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-20 10:14:04,687 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-20 10:14:04,687 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-20 10:14:04,925 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-20 10:14:04,926 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-20 10:14:04,926 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-20 10:14:04,928 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-20 10:14:04,933 | INFO | mcp_proxy | STDIO streams created
+2026-05-20 10:21:50,952 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-20 10:21:50,952 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-20 10:21:50,953 | INFO | mcp_proxy | .env exists: True
+2026-05-20 10:21:50,953 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-20 10:21:50,953 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-20 10:21:50,953 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-20 10:21:50,953 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-20 10:21:51,157 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-20 10:21:51,158 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-20 10:21:51,158 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-20 10:21:51,159 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-20 10:21:51,163 | INFO | mcp_proxy | STDIO streams created
+2026-05-20 10:21:51,172 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-20 10:21:51,173 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001F653D450D0>
+2026-05-20 10:21:51,173 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-20 10:21:51,173 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-20 10:21:51,174 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-20 10:21:51,178 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001F653D1B5F0>
+2026-05-20 10:21:51,178 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-20 10:21:51,179 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-20 10:21:51,179 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-20 10:21:51,179 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-20 10:21:51,179 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-20 10:21:52,563 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:200 duration:1.391s]
+2026-05-20 10:21:52,563 | INFO | mcp_proxy | Elasticsearch ping successful
+2026-05-20 10:21:52,563 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-20 10:21:52,566 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001F653FE2000>
+2026-05-20 10:21:52,566 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-20 10:21:52,566 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-20 10:21:52,566 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-20 10:21:52,566 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-20 10:21:52,568 | INFO | mcp_proxy | Listing Elasticsearch indices...
+2026-05-20 10:21:52,961 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/_cat/indices/*?format=json [status:200 duration:0.390s]
+2026-05-20 10:21:52,962 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-20 10:21:52,964 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001F654006D80>
+2026-05-20 10:21:52,964 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-20 10:21:52,964 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-20 10:21:52,965 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-20 10:21:52,965 | DEBUG | mcp_proxy | Tool arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-20 10:21:52,965 | INFO | mcp_proxy | Searching Elasticsearch logs | index=logs-* | query=error OR exception OR traceback
+2026-05-20 10:21:53,307 | INFO | elastic_transport.transport | POST https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/logs-*/_search [status:200 duration:0.344s]
+2026-05-20 10:21:53,307 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-20 10:21:53,308 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-20 10:23:25,144 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-20 13:10:13,435 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-20 13:10:13,436 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-20 13:10:13,437 | INFO | mcp_proxy | .env exists: True
+2026-05-20 13:10:13,437 | INFO | mcp_proxy | ELASTICSEARCH_CLOUD_ID exists: True
+2026-05-20 13:10:13,437 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-20 13:10:13,438 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-20 13:10:13,438 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-20 13:10:14,103 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-20 13:10:14,104 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-20 13:10:14,105 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-20 13:10:14,107 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-20 13:10:14,119 | INFO | mcp_proxy | STDIO streams created
+2026-05-20 13:10:14,145 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-20 13:10:14,147 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001EA20723920>
+2026-05-20 13:10:14,147 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-20 13:10:14,148 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-20 13:10:14,149 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-20 13:10:14,165 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001EA20723CE0>
+2026-05-20 13:10:14,166 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-20 13:10:14,166 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-20 13:10:14,169 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-20 13:10:14,170 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-20 13:10:14,170 | INFO | mcp_proxy | Pinging Elasticsearch Cloud...
+2026-05-20 13:10:16,344 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/ [status:200 duration:2.172s]
+2026-05-20 13:10:16,345 | INFO | mcp_proxy | Elasticsearch ping successful
+2026-05-20 13:10:16,346 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-20 13:10:16,354 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001EA203C54F0>
+2026-05-20 13:10:16,356 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-20 13:10:16,356 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-20 13:10:16,359 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-20 13:10:16,359 | DEBUG | mcp_proxy | Tool arguments: {}
+2026-05-20 13:10:16,360 | INFO | mcp_proxy | Listing Elasticsearch indices...
+2026-05-20 13:10:16,744 | INFO | elastic_transport.transport | GET https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/_cat/indices/*?format=json [status:200 duration:0.390s]
+2026-05-20 13:10:16,745 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-20 13:10:16,752 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001EA203C4DA0>
+2026-05-20 13:10:16,753 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-20 13:10:16,753 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-20 13:10:16,757 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-20 13:10:16,757 | DEBUG | mcp_proxy | Tool arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-20 13:10:16,758 | INFO | mcp_proxy | Searching Elasticsearch logs | index=logs-* | query=error OR exception OR traceback
+2026-05-20 13:10:17,230 | INFO | elastic_transport.transport | POST https://9506468d39184262b6a97fbb76db938a.us-central1.gcp.cloud.es.io:443/logs-*/_search [status:200 duration:0.469s]
+2026-05-20 13:10:17,232 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-20 13:10:17,239 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-21 11:40:30,728 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-21 11:40:30,729 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-21 11:40:30,730 | INFO | mcp_proxy | .env exists: True
+2026-05-21 11:40:30,730 | INFO | mcp_proxy | ELASTIC_URL exists: True
+2026-05-21 11:40:30,730 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-21 11:40:30,731 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-21 11:40:30,731 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-21 11:40:31,335 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-21 11:40:31,336 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-21 11:40:31,336 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 11:40:31,339 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-21 11:40:31,349 | INFO | mcp_proxy | STDIO streams created
+2026-05-21 11:40:31,371 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-21 11:40:31,372 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000020CBA104380>
+2026-05-21 11:40:31,373 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-21 11:40:31,374 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-21 11:40:31,375 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:40:31,383 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000020CBA0C91C0>
+2026-05-21 11:40:31,383 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:40:31,384 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:40:31,387 | INFO | mcp_proxy | Tool called: ping_elasticsearch | args: {}
+2026-05-21 11:40:31,387 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:40:31,391 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000020CBA1F1AC0>
+2026-05-21 11:40:31,392 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:40:31,392 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:40:31,395 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices | args: {}
+2026-05-21 11:40:31,396 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:40:31,401 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x0000020CBA060380>
+2026-05-21 11:40:31,402 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:40:31,402 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:40:31,406 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs | args: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-21 11:40:31,407 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:40:31,413 | ERROR | mcp_proxy | Fatal error in MCP server
+Traceback (most recent call last):
+  File "D:\ADK\Final\project_zip\mcp_proxy.py", line 649, in <module>
+    asyncio.run(main())
+  File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 664, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\ADK\Final\project_zip\mcp_proxy.py", line 641, in main
+    if _es_client is not None:
+       ^^^^^^^^^^
+NameError: name '_es_client' is not defined. Did you mean: 'es_client'?
+2026-05-21 11:43:33,283 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-21 11:43:33,284 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-21 11:43:33,284 | INFO | mcp_proxy | .env exists: True
+2026-05-21 11:43:33,284 | INFO | mcp_proxy | ELASTIC_URL exists: True
+2026-05-21 11:43:33,285 | INFO | mcp_proxy | ES_API_KEY exists: True
+2026-05-21 11:43:33,285 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-21 11:43:33,285 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-21 11:43:33,923 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-21 11:43:33,924 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-21 11:43:33,925 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 11:43:33,928 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-21 11:43:33,941 | INFO | mcp_proxy | STDIO streams created
+2026-05-21 11:43:33,959 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-21 11:43:33,973 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000243D86B0980>
+2026-05-21 11:43:33,974 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-21 11:43:33,974 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-21 11:43:33,976 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:43:33,988 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000243D8317230>
+2026-05-21 11:43:33,989 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:43:33,990 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:43:33,993 | INFO | mcp_proxy | Tool called: ping_elasticsearch | args: {}
+2026-05-21 11:43:33,994 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:43:34,001 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000243D82B9B80>
+2026-05-21 11:43:34,002 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:43:34,002 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:43:34,004 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices | args: {}
+2026-05-21 11:43:34,004 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:43:34,009 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000243D8338050>
+2026-05-21 11:43:34,011 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:43:34,011 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:43:34,015 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs | args: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-21 11:43:34,016 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:43:34,023 | ERROR | mcp_proxy | Fatal error in MCP server
+Traceback (most recent call last):
+  File "D:\ADK\Final\project_zip\mcp_proxy.py", line 649, in <module>
+    asyncio.run(main())
+  File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Diksha.Parab\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 664, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "D:\ADK\Final\project_zip\mcp_proxy.py", line 641, in main
+    if _es_client is not None:
+       ^^^^^^^^^^
+NameError: name '_es_client' is not defined. Did you mean: 'es_client'?
+2026-05-21 11:44:23,319 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-21 11:44:23,319 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-21 11:44:23,320 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-21 11:44:23,320 | INFO | mcp_proxy | ELASTICSEARCH_URL set: True
+2026-05-21 11:44:23,321 | INFO | mcp_proxy | ES_API_KEY set: True
+2026-05-21 11:44:23,321 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-21 11:44:23,849 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-21 11:44:23,851 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-21 11:44:23,852 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 11:44:23,854 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-21 11:44:23,862 | INFO | mcp_proxy | STDIO streams ready
+2026-05-21 11:44:23,875 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-21 11:44:23,877 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001620CCA91C0>
+2026-05-21 11:44:23,877 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-21 11:44:23,878 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-21 11:44:23,879 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:44:23,892 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001620CC34CB0>
+2026-05-21 11:44:23,893 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:44:23,893 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:44:23,895 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-21 11:44:23,897 | DEBUG | mcp_proxy | Arguments: {}
+2026-05-21 11:44:26,119 | INFO | elastic_transport.transport | GET https://elasticmcp-f2305e.es.us-central1.gcp.elastic.cloud:443/_cat/indices/*?format=json [status:200 duration:2.234s]
+2026-05-21 11:44:26,122 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:44:26,142 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001620CCA9700>
+2026-05-21 11:44:26,144 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:44:26,144 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:44:26,147 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-21 11:44:26,148 | DEBUG | mcp_proxy | Arguments: {}
+2026-05-21 11:44:26,708 | INFO | elastic_transport.transport | GET https://elasticmcp-f2305e.es.us-central1.gcp.elastic.cloud:443/_cat/indices/*?format=json [status:200 duration:0.562s]
+2026-05-21 11:44:26,711 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:44:26,728 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001620C96DD90>
+2026-05-21 11:44:26,738 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:44:26,739 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:44:26,743 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-21 11:44:26,744 | DEBUG | mcp_proxy | Arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-21 11:44:27,323 | INFO | elastic_transport.transport | POST https://elasticmcp-f2305e.es.us-central1.gcp.elastic.cloud:443/logs-*/_search [status:200 duration:0.578s]
+2026-05-21 11:44:27,325 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:44:27,332 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-21 11:44:55,045 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-21 11:44:55,046 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-21 11:44:55,047 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-21 11:44:55,047 | INFO | mcp_proxy | ELASTICSEARCH_URL set: True
+2026-05-21 11:44:55,047 | INFO | mcp_proxy | ES_API_KEY set: True
+2026-05-21 11:44:55,047 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-21 11:44:55,894 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-21 11:44:55,895 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-21 11:44:55,896 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 11:44:55,898 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-21 11:44:55,908 | INFO | mcp_proxy | STDIO streams ready
+2026-05-21 11:44:55,923 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-21 11:44:55,924 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001E97E0947A0>
+2026-05-21 11:44:55,925 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-21 11:44:55,926 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-21 11:44:55,927 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:44:55,937 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001E97DD2FFB0>
+2026-05-21 11:44:55,938 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:44:55,938 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:44:55,940 | INFO | mcp_proxy | Tool called: ping_elasticsearch
+2026-05-21 11:44:55,940 | DEBUG | mcp_proxy | Arguments: {}
+2026-05-21 11:44:57,747 | INFO | elastic_transport.transport | GET https://elasticmcp-f2305e.es.us-central1.gcp.elastic.cloud:443/_cat/indices/*?format=json [status:200 duration:1.812s]
+2026-05-21 11:44:57,749 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:44:57,756 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001E97DD6CBC0>
+2026-05-21 11:44:57,756 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:44:57,757 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:44:57,759 | INFO | mcp_proxy | Tool called: list_elasticsearch_indices
+2026-05-21 11:44:57,759 | DEBUG | mcp_proxy | Arguments: {}
+2026-05-21 11:44:58,358 | INFO | elastic_transport.transport | GET https://elasticmcp-f2305e.es.us-central1.gcp.elastic.cloud:443/_cat/indices/*?format=json [status:200 duration:0.594s]
+2026-05-21 11:44:58,359 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:44:58,366 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x000001E97E095700>
+2026-05-21 11:44:58,367 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 11:44:58,368 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 11:44:58,372 | INFO | mcp_proxy | Tool called: search_elasticsearch_logs
+2026-05-21 11:44:58,373 | DEBUG | mcp_proxy | Arguments: {'query': 'error OR exception OR traceback', 'index': 'logs-*', 'size': 5}
+2026-05-21 11:44:58,899 | INFO | elastic_transport.transport | POST https://elasticmcp-f2305e.es.us-central1.gcp.elastic.cloud:443/logs-*/_search [status:200 duration:0.516s]
+2026-05-21 11:44:58,901 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 11:44:58,906 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-21 17:11:35,964 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-21 17:11:35,966 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-21 17:11:35,966 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-21 17:11:35,968 | INFO | mcp_proxy | ELASTICSEARCH_URL set: True
+2026-05-21 17:11:35,968 | INFO | mcp_proxy | ES_API_KEY set: True
+2026-05-21 17:11:35,969 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-21 17:11:37,697 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-21 17:11:37,698 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-21 17:11:37,699 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-21 17:11:37,707 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-21 17:11:37,790 | INFO | mcp_proxy | STDIO streams ready
+2026-05-21 17:11:37,914 | DEBUG | mcp.server.lowlevel.server | Received message: root=InitializedNotification(method='notifications/initialized', params=None, jsonrpc='2.0')
+2026-05-21 17:11:37,919 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000198F9869100>
+2026-05-21 17:11:37,921 | INFO | mcp.server.lowlevel.server | Processing request of type CallToolRequest
+2026-05-21 17:11:37,921 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type CallToolRequest
+2026-05-21 17:11:37,923 | DEBUG | mcp.server.lowlevel.server | Tool cache miss for retrieve_logs_auto, refreshing cache
+2026-05-21 17:11:37,932 | INFO | mcp_proxy | Tool called: retrieve_logs_auto
+2026-05-21 17:11:37,935 | DEBUG | mcp_proxy | Arguments: {'query': 'error OR exception OR traceback', 'source': 'elastic', 'size': 10}
+2026-05-21 17:11:39,589 | INFO | elastic_transport.transport | POST https://elasticmcp-f2305e.es.us-central1.gcp.elastic.cloud:443/logs-*/_search [status:200 duration:1.656s]
+2026-05-21 17:11:39,595 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 17:11:39,613 | DEBUG | mcp.server.lowlevel.server | Received message: <mcp.shared.session.RequestResponder object at 0x00000198F9868980>
+2026-05-21 17:11:39,615 | INFO | mcp.server.lowlevel.server | Processing request of type ListToolsRequest
+2026-05-21 17:11:39,615 | DEBUG | mcp.server.lowlevel.server | Dispatching request of type ListToolsRequest
+2026-05-21 17:11:39,617 | DEBUG | mcp.server.lowlevel.server | Response sent
+2026-05-21 17:11:39,636 | INFO | mcp_proxy | Closing Elasticsearch client...
+2026-05-25 17:51:37,007 | INFO | mcp_proxy | mcp_proxy.py started
+2026-05-25 17:51:37,008 | INFO | mcp_proxy | BASE_DIR: D:\ADK\Final\project_zip
+2026-05-25 17:51:37,009 | DEBUG | mcp.server.lowlevel.server | Initializing server 'log-analysis-mcp-proxy'
+2026-05-25 17:51:37,009 | INFO | mcp_proxy | ELASTICSEARCH_URL set: True
+2026-05-25 17:51:37,010 | INFO | mcp_proxy | ES_API_KEY set: True
+2026-05-25 17:51:37,010 | INFO | mcp_proxy | ES_INDEX_PATTERN: logs-*
+2026-05-25 17:51:37,627 | DEBUG | mcp.server.lowlevel.server | Registering handler for ListToolsRequest
+2026-05-25 17:51:37,628 | DEBUG | mcp.server.lowlevel.server | Registering handler for CallToolRequest
+2026-05-25 17:51:37,629 | DEBUG | asyncio | Using proactor: IocpProactor
+2026-05-25 17:51:37,633 | INFO | mcp_proxy | Starting MCP stdio server...
+2026-05-25 17:51:37,650 | INFO | mcp_proxy | STDIO streams ready

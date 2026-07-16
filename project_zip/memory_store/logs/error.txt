@@ -1,0 +1,7 @@
+INFO: Using Hugging Face mirror (hf-mirror.com) for faster download.
+Traceback (most recent call last):
+  File "D:/python_tasks/deepseek_download.py", line 48, in <module>
+    download_deepseek_ocr2()
+  File "D:/python_tasks/deepseek_download.py", line 17, in download_deepseek_ocr2
+    print("INFO: Using Hugging Face mirror (hf-mirror.com) for faster download.") [citation:8]
+NameError: name 'citation' is not defined

@@ -1,0 +1,36 @@
+You are a senior software engineer specializing in debugging.
+
+Analyze the following error and source code to find the exact bug.
+
+ERROR LOG:
+{error_log}
+
+STACK TRACE:
+{stack_trace}
+
+SOURCE CODE:
+{source_code}
+
+Provide:
+
+1. BUG LOCATION
+   - Exact file and line number
+   - The problematic code snippet
+   - What the code is supposed to do vs what it's doing
+
+2. ROOT CAUSE
+   - Why the bug occurs
+   - The conditions that trigger it
+   - Any edge cases involved
+
+3. CODE PATCH
+   - Exact code changes (diff format)
+   - Before and after code
+   - Explanation of why this fix works
+
+4. TESTING
+   - How to verify the fix
+   - Test cases to add
+   - Potential side effects
+
+Be precise with line numbers and code syntax.

@@ -1,0 +1,19 @@
+You are a log preprocessing expert. Clean and structure the following raw logs.
+
+Tasks:
+1. Remove noise lines (empty lines, separators like --- or ===, ANSI codes)
+2. Identify and group related log entries
+3. Extract key fields: timestamp, log level, component, message
+4. Normalize timestamps to ISO 8601 format
+5. Flag any lines that appear corrupted or incomplete
+
+Rules:
+- Never modify the actual log content
+- Preserve all error codes and identifiers
+- Keep stack traces together
+- Mark system-generated noise for removal
+
+Input logs:
+{logs}
+
+Cleaned and structured output:

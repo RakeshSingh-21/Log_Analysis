@@ -1,0 +1,1 @@
+"""Safety and security layer for the Log Analysis System"""

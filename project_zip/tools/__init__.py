@@ -1,0 +1,1 @@
+"""MCP-compatible tools for the Log Analysis System"""
