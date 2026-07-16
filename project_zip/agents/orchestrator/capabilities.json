@@ -1,0 +1,32 @@
+{
+  "agent_name": "orchestrator",
+  "agent_id": "orchestrator_v1",
+  "domain": "coordination",
+  "capabilities": [
+    "decompose_user_query",
+    "discover_capable_agents",
+    "coordinate_agent_pipeline",
+    "handle_out_of_scope_queries",
+    "manage_execution_flow",
+    "aggregate_results",
+    "handle_edge_cases",
+    "request_human_input",
+    "detect_loops"
+  ],
+  "limitations": [
+    "Cannot perform specialized agent tasks directly",
+    "Cannot generate log analyses",
+    "Cannot debug code",
+    "Cannot access external systems",
+    "Maximum 3 retry attempts per task"
+  ],
+  "preconditions": [
+    "agents_registered",
+    "communication_bus_active"
+  ],
+  "required_tools": [],
+  "fallback_agents": [],
+  "confidence_threshold": 0.5,
+  "max_iterations": 3,
+  "out_of_scope_message": "I coordinate agents and manage the workflow. For specific tasks, I will route you to the appropriate specialist agent."
+}

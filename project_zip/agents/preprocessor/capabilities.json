@@ -1,0 +1,30 @@
+{
+  "agent_name": "preprocessor",
+  "agent_id": "preprocessor_v1",
+  "domain": "log_processing",
+  "capabilities": [
+    "clean_logs",
+    "remove_noise",
+    "parse_logs",
+    "normalize_timestamps",
+    "normalize_ip_addresses",
+    "chunk_large_inputs",
+    "structure_unstructured_logs",
+    "detect_log_format"
+  ],
+  "limitations": [
+    "Cannot interpret log semantics",
+    "Cannot classify error types",
+    "Cannot generate solutions",
+    "MAX_CHUNK_SIZE: 4000 tokens",
+    "May lose cross-chunk context"
+  ],
+  "preconditions": [
+    "raw_logs_present"
+  ],
+  "required_tools": [],
+  "fallback_agents": ["orchestrator"],
+  "confidence_threshold": 0.6,
+  "max_iterations": 2,
+  "out_of_scope_message": "I clean, parse, and structure raw logs. For analysis and solutions, use the Analyzer or Solver agents."
+}

@@ -1,0 +1,25 @@
+{
+  "agent_name": "analyzer",
+  "agent_id": "analyzer_v1",
+  "domain": "log_analysis",
+  "capabilities": [
+    "classify_logs",
+    "detect_intent",
+    "confidence_scoring",
+    "identify_severity",
+    "detect_patterns"
+  ],
+  "limitations": [
+    "Cannot generate fixes",
+    "Cannot debug code",
+    "Cannot access external data"
+  ],
+  "preconditions": [
+    "clean_logs_present"
+  ],
+  "required_tools": [],
+  "fallback_agents": ["orchestrator"],
+  "confidence_threshold": 0.6,
+  "max_iterations": 2,
+  "out_of_scope_message": "I can only classify logs and detect intent. For solutions, use the Solver agent."
+}

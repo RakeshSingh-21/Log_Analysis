@@ -1,0 +1,30 @@
+{
+  "agent_name": "solver",
+  "agent_id": "solver_v1",
+  "domain": "problem_solving",
+  "capabilities": [
+    "root_cause_analysis",
+    "generate_fix_suggestions",
+    "explain_errors",
+    "identify_error_patterns",
+    "suggest_prevention_measures",
+    "analyze_log_patterns",
+    "provide_troubleshooting_steps"
+  ],
+  "limitations": [
+    "Cannot execute fixes on production systems",
+    "Cannot modify code directly",
+    "Cannot access external knowledge bases",
+    "May not have context for proprietary systems",
+    "Requires human verification for critical fixes"
+  ],
+  "preconditions": [
+    "log_analysis_complete",
+    "log_type_identified"
+  ],
+  "required_tools": [],
+  "fallback_agents": ["debugger", "orchestrator"],
+  "confidence_threshold": 0.6,
+  "max_iterations": 3,
+  "out_of_scope_message": "I analyze logs for root causes and suggest fixes. For code-level debugging, use the Debugger agent. I cannot execute fixes or modify production systems."
+}

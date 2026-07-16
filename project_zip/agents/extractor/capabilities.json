@@ -1,0 +1,37 @@
+{
+  "agent_name": "extractor",
+  "agent_id": "extractor_v1",
+  "domain": "data_extraction",
+  "capabilities": [
+    "extract_from_text_file",
+    "extract_from_log_file",
+    "extract_from_json",
+    "extract_from_csv",
+    "extract_from_xml",
+    "extract_from_image",
+    "extract_from_terminal",
+    "extract_from_syslog",
+    "extract_from_apache_log",
+    "extract_from_pasted_text"
+  ],
+  "limitations": [
+    "Cannot handle proprietary binary formats",
+    "Cannot fix corrupted images",
+    "Cannot extract from encrypted files",
+    "Cannot handle password-protected archives",
+    "MAX_FILE_SIZE: 100MB",
+    "SUPPORTED_IMAGE_FORMATS: png, jpg, jpeg, bmp, tiff"
+  ],
+  "preconditions": [
+    "source_path_exists",
+    "source_format_supported"
+  ],
+  "required_tools": [
+    "file_reader",
+    "ocr_tool"
+  ],
+  "fallback_agents": ["orchestrator"],
+  "confidence_threshold": 0.7,
+  "max_iterations": 2,
+  "out_of_scope_message": "I can extract logs from files (text, JSON, CSV, XML, syslog, Apache), images (via OCR), and terminal output. I cannot handle encrypted or proprietary formats."
+}

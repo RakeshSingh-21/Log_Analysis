@@ -1,0 +1,26 @@
+{
+  "agent_name": "memory",
+  "agent_id": "memory_v1",
+  "domain": "knowledge_management",
+  "capabilities": [
+    "store_log_analysis",
+    "retrieve_similar_cases",
+    "search_by_error_pattern",
+    "retrieve_past_solutions",
+    "index_log_entries",
+    "find_related_errors",
+    "provide_context_for_retry"
+  ],
+  "limitations": [
+    "Cannot generate new solutions",
+    "Limited to stored data",
+    "Storage capacity depends on ChromaDB",
+    "May not find exact matches for unique errors"
+  ],
+  "preconditions": [],
+  "required_tools": ["vector_search"],
+  "fallback_agents": ["orchestrator"],
+  "confidence_threshold": 0.4,
+  "max_iterations": 2,
+  "out_of_scope_message": "I store and retrieve past log analyses. I cannot generate new solutions or analyze logs directly."
+}

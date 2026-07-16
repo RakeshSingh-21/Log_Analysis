@@ -1,0 +1,30 @@
+{
+  "agent_name": "critic",
+  "agent_id": "critic_v1",
+  "domain": "quality_assurance",
+  "capabilities": [
+    "validate_solution_quality",
+    "detect_hallucinations",
+    "check_factual_consistency",
+    "validate_logical_coherence",
+    "assess_completeness",
+    "safety_audit",
+    "confidence_scoring",
+    "provide_feedback_for_retry"
+  ],
+  "limitations": [
+    "Cannot validate against external ground truth",
+    "Cannot execute solutions to test them",
+    "May not catch all edge cases",
+    "Requires sufficient context for validation"
+  ],
+  "preconditions": [
+    "solution_generated",
+    "original_logs_available"
+  ],
+  "required_tools": [],
+  "fallback_agents": ["orchestrator"],
+  "confidence_threshold": 0.5,
+  "max_iterations": 3,
+  "out_of_scope_message": "I validate solutions for quality and safety. I cannot generate new solutions or access external data."
+}

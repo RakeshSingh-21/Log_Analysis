@@ -1,0 +1,38 @@
+{
+  "agent_name": "debugger",
+  "agent_id": "debugger_v1",
+  "domain": "code_analysis",
+
+  "capabilities": [
+    "parse_stack_trace",
+    "identify_error_location",
+    "extract_error_context",
+    "analyze_code_context",
+    "generate_code_patch",
+    "validate_patch_syntax",
+    "explain_code_changes",
+    "detect_anti_patterns",
+    "proactive_code_analysis",
+    "multi_language_debugging",
+    "retry_patch_generation"
+  ],
+
+  "limitations": [
+    "Cannot execute patches or run tests",
+    "Cannot access files on disk — source must be provided in the message",
+    "Cannot analyze binary or compiled code",
+    "Patch quality depends on LLM model quality and source code availability",
+    "MAX_CODE_SIZE: 10000 lines (3000 chars sent to LLM due to context window)"
+  ],
+
+  "preconditions": [
+    "stack_trace_or_source_code_present"
+  ],
+
+  "required_tools": ["code_parser", "patch_generator"],
+  "fallback_agents": ["solver", "orchestrator"],
+  "confidence_threshold": 0.5,
+  "max_iterations": 3,
+
+  "out_of_scope_message": "I debug code errors from stack traces and generate patches. I support Python, Java, JavaScript, TypeScript, Go, Rust, C#, C/C++, Ruby, and PHP. Without a stack trace or source code I can only give general guidance."
+}
